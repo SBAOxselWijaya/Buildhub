@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami | BuildHub Pro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🔨 BuildHub Pro</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1 class="text-center mb-5 text-primary">Hubungi Kami</h1>
+        
+        <div class="row">
+            <div class="col-lg-5 mb-4">
+                <div class="card p-4 shadow-sm h-100">
+                    <h3>Informasi Kantor</h3>
+                    <hr>
+                    <p><i class="bi bi-geo-alt-fill me-2 text-danger"></i> Alamat: Jalan Proyek Sukses No. 12, Jakarta</p>
+                    
+                    <p><i class="bi bi-telephone-fill me-2 text-info"></i> Telepon/WhatsApp: 081219888790</p>
+                    
+                    <p><i class="bi bi-envelope-fill me-2 text-warning"></i> Email: bryanadam926@gmail.com</p>
+                    
+                    <p><i class="bi bi-clock-fill me-2 text-secondary"></i> Jam Operasional: Senin - Jumat, 08:00 - 17:00 WIB</p>
+                    
+                    <h3 class="mt-4">Kontak Cepat</h3>
+                    
+                    <div class="d-flex flex-column gap-2">
+                        <p class="mb-0">
+                            <a href="https://www.instagram.com/sbryan927" target="_blank" class="me-3 text-decoration-none d-inline-flex align-items-center" title="Instagram sbryan927">
+                                <i class="bi bi-instagram fs-3 text-danger me-2"></i> 
+                                <span class="fw-bold text-dark">Instagram (@sbryan927)</span>
+                            </a>
+                        </p>
+                        <p class="mb-0">
+                            <a href="mailto:bryanadam926@gmail.com" class="me-3 text-decoration-none d-inline-flex align-items-center" title="Kirim Email via Gmail">
+                                <i class="bi bi-envelope-fill fs-3 text-warning me-2"></i>
+                                <span class="fw-bold text-dark">Email (bryanadam926)</span>
+                            </a>
+                        </p>
+                        <p class="mb-0">
+                            <a href="https://wa.me/6281219888790" target="_blank" class="me-3 text-decoration-none d-inline-flex align-items-center" title="Hubungi via WhatsApp">
+                                <i class="bi bi-whatsapp fs-3 text-success me-2"></i>
+                                <span class="fw-bold text-dark">WhatsApp (081219888790)</span>
+                            </a>
+                        </p>
+                    </div>
+                    </div>
+            </div>
+
+            <div class="col-lg-7 mb-4">
+                <div class="card p-4 shadow-sm h-100">
+                    <h3>Kirim Pesan Langsung</h3>
+                    <form action="#" method="POST"> 
+                        <div class="mb-3">
+                            <label for="nama" class="form-label">Nama Lengkap</label>
+                            <input type="text" class="form-control" id="nama" name="nama" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="pesan" class="form-label">Pesan Anda</label>
+                            <textarea class="form-control" id="pesan" name="pesan" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-12">
+                <h3 class="text-center mb-3">Lokasi Kami</h3>
+                <div class="ratio ratio-16x9 shadow-lg rounded">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31730.015112345!2d106.8142!3d-6.2088!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f52d9b689d7d%3A0x4542c3f8e0d4e92!2sJakarta%20Pusat%2C%20Kota%20Jakarta%20Pusat%2C%20Daerah%20Khusus%20Ibukota%20Jakarta!5e0!3m2!1sid!2sid!4v1677810000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="bg-dark text-white text-center text-lg-start mt-5">
+        <div class="text-center p-3">
+            © 2025 BuildHub Pro.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+/* Styling Kustom Dasar */
+body {
+    background-color: #f8f9fa; /* Latar belakang abu muda */
+    color: #333;
+}
+
+/* --- Call-to-Action (Warna Kustom) --- */
+.btn-primary {
+    background-color: #ff6600; 
+    border-color: #ff6600;
+}
+.btn-primary:hover {
+    background-color: #cc5200;
+    border-color: #cc5200;
+}
+.text-primary {
+    color: #ff6600 !important;
+}
+.text-success {
+    /* Mengubah warna sukses menjadi hijau WhatsApp */
+    color: #25D366 !important; 
+}
+.btn-success {
+    background-color: #25D366;
+    border-color: #25D366;
+}
+.btn-success:hover {
+    background-color: #1FAF59;
+    border-color: #1FAF59;
+}
+
+/* --- Styling Katalog Produk --- */
+.product-card {
+    border: none; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease-in-out;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.product-img-top {
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 10px 10px 0 0;
+}
+
+.price-tag {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #007bff; /* Warna harga biru */
+}
+
+/* --- Styling Floating Cart Button --- */
+.floating-cart-button {
+    position: fixed;
+    bottom: 30px; /* Jarak dari bawah */
+    right: 30px; /* Jarak dari kanan */
+    width: 60px; /* Ukuran tombol */
+    height: 60px;
+    font-size: 1.5rem;
+    padding: 0;
+    z-index: 1050; /* Pastikan di atas elemen lain */
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    padding: 5px 8px;
+    border: 2px solid white;
+}
